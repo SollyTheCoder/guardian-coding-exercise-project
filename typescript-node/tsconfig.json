@@ -1,14 +1,14 @@
 {
   "extends": "@guardian/tsconfig",
   "compilerOptions": {
+    "module": "node16",
+    "moduleResolution": "node16",
     "noUncheckedIndexedAccess": false, // disabled to prevent errors in C-style loops: https://github.com/guardian/coding-exercise-project/pull/111#discussion_r1481440786
-    "outDir": "dist",
-    "sourceMap": true
+    "rootDir": ".",
+    "outDir": "./dist",
+    "sourceMap": true,
+    "types": ["@types/jest"]
   },
-  "include": [
-    "src/**/*.ts"
-  ],
-  "exclude": [
-    "node_modules"
-  ]
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules"]
 }

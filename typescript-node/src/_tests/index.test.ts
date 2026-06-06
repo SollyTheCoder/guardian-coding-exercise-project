@@ -1,4 +1,4 @@
-import { myConst } from ".";
+import { myConst } from "..";
 
 describe("Pairing test", () => {
   it("runs", () => {
